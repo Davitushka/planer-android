@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Forest teal: спокойный продуктивный акцент -->
+    <color name="primary">#1F6F5B</color>
+    <color name="primary_dark">#164F41</color>
+    <color name="primary_container">#D5EDE5</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="secondary">#3E5C57</color>
+    <color name="accent">#2A9D8F</color>
+    <color name="surface">#F2F5F3</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="outline_soft">#D0DBD6</color>
+    <color name="text_primary">#1A2421</color>
+    <color name="text_secondary">#5C6B66</color>
+    <color name="ic_launcher_background">#1F6F5B</color>
+    <color name="category_work">#B93A3A</color>
+    <color name="category_personal">#1F6F5B</color>
+    <color name="category_study">#3B6EA5</color>
+    <color name="category_other">#6B7280</color>
+    <color name="due_overdue">#B93A3A</color>
+    <color name="nav_indicator">#D5EDE5</color>
+</resources>

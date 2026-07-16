@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#2A9D8F</color>
+    <color name="primary_dark">#1F6F5B</color>
+    <color name="primary_container">#1A3D36</color>
+    <color name="on_primary">#06201A</color>
+    <color name="secondary">#A8C5BE</color>
+    <color name="accent">#5EEAD4</color>
+    <color name="surface">#121A18</color>
+    <color name="surface_card">#1C2724</color>
+    <color name="outline_soft">#2F3F3A</color>
+    <color name="text_primary">#E8F0ED</color>
+    <color name="text_secondary">#9BB0A9</color>
+    <color name="ic_launcher_background">#1F6F5B</color>
+    <color name="category_work">#E57373</color>
+    <color name="category_personal">#2A9D8F</color>
+    <color name="category_study">#64B5F6</color>
+    <color name="category_other">#9CA3AF</color>
+    <color name="due_overdue">#EF9A9A</color>
+    <color name="nav_indicator">#1A3D36</color>
+</resources>
